@@ -7287,26 +7287,35 @@ AnimationClip:
       - serializedVersion: 3
         time: 5.0416665
         value: {x: 12.77, y: -60.436253, z: 0.302}
-        inSlope: {x: -0.49651608, y: -10.894649, z: 0}
-        outSlope: {x: -0.49651608, y: -10.894649, z: 0}
+        inSlope: {x: -0.69963634, y: -10.894649, z: 0}
+        outSlope: {x: -0.69963634, y: -10.894649, z: 0}
         tangentMode: 0
         weightedMode: 0
         inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
         outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
       - serializedVersion: 3
         time: 5.0833335
-        value: {x: 12.741857, y: -60.894, z: 0.30079868}
-        inSlope: {x: -0.8531782, y: -11.078926, z: -0.05747179}
-        outSlope: {x: -0.8531782, y: -11.078926, z: -0.05747179}
+        value: {x: 12.706041, y: -60.894, z: 0.2964947}
+        inSlope: {x: -2.3582563, y: -11.078926, z: -0.26235119}
+        outSlope: {x: -2.3582563, y: -11.078926, z: -0.26235119}
         tangentMode: 0
         weightedMode: 0
         inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
         outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
       - serializedVersion: 3
-        time: 9.25
-        value: {x: -14.145, y: -105.04205, z: -3.81}
-        inSlope: {x: 0, y: -10.278246, z: 0}
-        outSlope: {x: 0, y: -10.278246, z: 0}
+        time: 7
+        value: {x: -14.145, y: -81.62332, z: -3.81}
+        inSlope: {x: 0, y: -10.586826, z: 0}
+        outSlope: {x: 0, y: -10.586826, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      - serializedVersion: 3
+        time: 11.708333
+        value: {x: 13.732, y: -130.23228, z: -1.9908221}
+        inSlope: {x: 0, y: -10.273331, z: 0.58813816}
+        outSlope: {x: 0, y: -10.273331, z: 0.58813816}
         tangentMode: 0
         weightedMode: 0
         inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
@@ -7374,7 +7383,7 @@ AnimationClip:
         inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
         outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
       - serializedVersion: 3
-        time: 9.25
+        time: 7
         value: {x: -0.000000051389666, y: 4.718448e-16, z: 0.000000037456104}
         inSlope: {x: 0, y: -0, z: 0}
         outSlope: {x: 0, y: -0, z: 0}
@@ -7490,14 +7499,14 @@ AnimationClip:
       - serializedVersion: 3
         time: 5.0416665
         value: 12.77
-        inSlope: -0.49651608
-        outSlope: -0.49651608
+        inSlope: -0.69963634
+        outSlope: -0.69963634
         tangentMode: 136
         weightedMode: 0
         inWeight: 0.33333334
         outWeight: 0.33333334
       - serializedVersion: 3
-        time: 9.25
+        time: 7
         value: -14.145
         inSlope: 0
         outSlope: 0
@@ -7506,7 +7515,7 @@ AnimationClip:
         inWeight: 0.33333334
         outWeight: 0.33333334
       - serializedVersion: 3
-        time: 16.708334
+        time: 11.708333
         value: 13.732
         inSlope: 0
         outSlope: 0
@@ -7638,7 +7647,7 @@ AnimationClip:
         inWeight: 0.33333334
         outWeight: 0.33333334
       - serializedVersion: 3
-        time: 9.25
+        time: 7
         value: -3.81
         inSlope: 0
         outSlope: 0
@@ -7713,7 +7722,7 @@ AnimationClip:
         inWeight: 0.33333334
         outWeight: 0.33333334
       - serializedVersion: 3
-        time: 9.25
+        time: 7
         value: -0.000000051389666
         inSlope: 0
         outSlope: 0
@@ -7788,7 +7797,7 @@ AnimationClip:
         inWeight: 0.33333334
         outWeight: 0.33333334
       - serializedVersion: 3
-        time: 9.25
+        time: 7
         value: 4.718448e-16
         inSlope: -0
         outSlope: -0
@@ -7863,7 +7872,7 @@ AnimationClip:
         inWeight: 0.33333334
         outWeight: 0.33333334
       - serializedVersion: 3
-        time: 9.25
+        time: 7
         value: 0.000000037456104
         inSlope: 0
         outSlope: 0
