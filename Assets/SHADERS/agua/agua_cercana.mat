@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: agua_cercana
+  m_Shader: {fileID: -6465566751694194690, guid: 0013acff09cf48bdbdef548817a850ca, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AlphaClip: 0
+    - _AlphaToMask: 0
+    - _Blend: 0
+    - _BlendModePreserveSpecular: 0
+    - _CastShadows: 1
+    - _ContactAmount: 0.6
+    - _ContactDepth: 0.12
+    - _ContactLife: 0.9
+    - _ContactRate: 3
+    - _ContactSize: 0.3
+    - _ContactWidth: 0.015
+    - _Cull: 2
+    - _DstBlend: 10
+    - _DstBlendAlpha: 10
+    - _FadeEnd: 51.6
+    - _FadeStart: 37.5
+    - _Gate: 0
+    - _HazeStrength: 0.37
+    - _Normal_Strength: 0
+    - _Opacity: 0.9
+    - _QueueControl: 0
+    - _QueueOffset: 0
+    - _ReceiveShadows: 1
+    - _ReflectStrength: 1
+    - _Refraction_Strength: 0
+    - _RippleScale: 4.26
+    - _RippleSpeed: 1.78
+    - _RippleStrength: 0.55
+    - _SceneReflection: 0.985
+    - _SceneReflectionDistance: 10
+    - _Second_Speed: 0
+    - _Speed: 0
+    - _SrcBlend: 5
+    - _SrcBlendAlpha: 1
+    - _Surface: 1
+    - _WorkflowMode: 1
+    - _XRMotionVectorsPass: 1
+    - _ZTest: 4
+    - _ZWrite: 0
+    - _ZWriteControl: 0
+    m_Colors:
+    - _ContactColor: {r: 1, g: 0.86, b: 0.7, a: 1}
+    - _HazeAfter: {r: 1, g: 0.58196723, b: 0, a: 1}
+    - _HazeBefore: {r: 0.745283, g: 0.5026816, b: 0, a: 1}
+    - _ReflectTint: {r: 0.19339621, g: 0.89914834, b: 1, a: 1}
+    - _SkyFallbackColor: {r: 0.764151, g: 0.16172282, b: 0.111739054, a: 1}
+    - _Tiling: {r: 0, g: 0, b: 0, a: 0}
+    - _WaterColor: {r: 0, g: 0.3556552, b: 0.3773585, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!114 &7342653489833424659
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Editor::UnityEditor.Rendering.Universal.AssetVersion
+  version: 10
